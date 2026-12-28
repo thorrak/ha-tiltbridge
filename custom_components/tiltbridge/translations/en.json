@@ -1,0 +1,53 @@
+{
+  "config": {
+    "flow_title": "{name}",
+    "step": {
+      "user": {
+        "description": "Enter the address of your TiltBridge.",
+        "data": {
+          "host": "Host"
+        },
+        "data_description": {
+          "host": "The host name or IP address you use to open the TiltBridge web page, such as tiltbridge.local."
+        }
+      },
+      "reconfigure": {
+        "description": "Update the address of your TiltBridge. If you have replaced it, enter the address of the new one to keep your existing Tilts and their history.",
+        "data": {
+          "host": "Host"
+        },
+        "data_description": {
+          "host": "The host name or IP address you use to open the TiltBridge web page, such as tiltbridge.local."
+        }
+      },
+      "zeroconf_confirm": {
+        "description": "Do you want to add {name} ({host}) to Home Assistant?"
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not connect to TiltBridge. Check the address, and that it is turned on.",
+      "invalid_host": "This is not a valid host name or IP address.",
+      "unsupported": "This device is not a TiltBridge, or its firmware needs to be updated."
+    },
+    "abort": {
+      "already_configured": "This TiltBridge is already set up.",
+      "already_in_progress": "This TiltBridge is already being set up.",
+      "cannot_connect": "Could not connect to TiltBridge.",
+      "reconfigure_successful": "The TiltBridge has been updated.",
+      "unsupported": "The firmware on this TiltBridge needs to be updated."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "gravity": {
+        "name": "Gravity"
+      },
+      "uncalibrated_gravity": {
+        "name": "Uncalibrated gravity"
+      },
+      "weeks_on_battery": {
+        "name": "Time on battery"
+      }
+    }
+  }
+}

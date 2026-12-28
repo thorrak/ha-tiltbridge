@@ -1,0 +1,15 @@
+{
+  "entity": {
+    "sensor": {
+      "gravity": {
+        "default": "mdi:beer"
+      },
+      "uncalibrated_gravity": {
+        "default": "mdi:beer-outline"
+      },
+      "weeks_on_battery": {
+        "default": "mdi:battery-clock"
+      }
+    }
+  }
+}
