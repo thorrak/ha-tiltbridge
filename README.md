@@ -13,7 +13,7 @@ A [Home Assistant](https://www.home-assistant.io/) integration that reads your T
 ### With HACS
 
 1. In HACS, open the menu in the top right and choose **Custom repositories**.
-2. Add `https://github.com/thorrak/tiltbridge_home_assistant` with the type **Integration**.
+2. Add `https://github.com/thorrak/ha-tiltbridge` with the type **Integration**.
 3. Search for TiltBridge, download it, and restart Home Assistant.
 
 ### Manually
